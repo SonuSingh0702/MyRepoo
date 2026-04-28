@@ -1,0 +1,7 @@
+Steps for gitpush a local to remote
+git hub account
+empty repo
+local system
+   git config --global user.name ""
+   git config --global user.email ""
+git push -u origin master
